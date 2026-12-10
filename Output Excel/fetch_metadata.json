@@ -1,7 +1,7 @@
 {
   "lc_lci_lev": {
     "beschreibung": "Arbeitskosten (Niveau) – Labour Cost Index",
-    "abruf_zeitpunkt": "2026-09-24T15:46:21",
+    "abruf_zeitpunkt": "2026-12-10T16:03:52",
     "zeilen": 1432,
     "filter": {
       "nace_r2": [
@@ -17,24 +17,24 @@
   },
   "nrg_pc_205": {
     "beschreibung": "Strompreise Nicht-Haushalte",
-    "abruf_zeitpunkt": "2026-09-24T15:46:21",
-    "zeilen": 29856,
+    "abruf_zeitpunkt": "2026-12-10T16:03:54",
+    "zeilen": 32502,
     "filter": {},
     "start_period": "2020",
     "datei": "nrg_pc_205_raw.xlsx"
   },
   "nrg_pc_203": {
     "beschreibung": "Gaspreise Nicht-Haushalte",
-    "abruf_zeitpunkt": "2026-09-24T15:46:28",
-    "zeilen": 38796,
+    "abruf_zeitpunkt": "2026-12-10T16:04:05",
+    "zeilen": 41838,
     "filter": {},
     "start_period": "2020",
     "datei": "nrg_pc_203_raw.xlsx"
   },
   "sts_inpr_m": {
     "beschreibung": "Industrieproduktionsindex (monatlich)",
-    "abruf_zeitpunkt": "2026-09-24T15:46:37",
-    "zeilen": 34060,
+    "abruf_zeitpunkt": "2026-12-10T16:04:20",
+    "zeilen": 35050,
     "filter": {
       "nace_r2": [
         "C2221",
@@ -57,8 +57,8 @@
   },
   "sts_inppd_m": {
     "beschreibung": "Erzeugerpreisindex Industrie, Inlandsmarkt (monatlich)",
-    "abruf_zeitpunkt": "2026-09-24T15:46:48",
-    "zeilen": 20139,
+    "abruf_zeitpunkt": "2026-12-10T16:04:33",
+    "zeilen": 20831,
     "filter": {
       "nace_r2": [
         "C2221",
@@ -80,7 +80,7 @@
     "datei": "sts_inppd_m_raw.xlsx"
   },
   "_merge": {
-    "merge_zeitpunkt": "2026-09-24T15:49:10",
+    "merge_zeitpunkt": "2026-12-10T16:08:48",
     "dateien": [
       "lc_lci_lev_final.xlsx",
       "merge_industrieproduktion_erzeugerpreise.xlsx",
@@ -95,8 +95,8 @@
   },
   "env_waspac": {
     "beschreibung": "Verpackungsabfälle und Recyclingquoten",
-    "abruf_zeitpunkt": "2026-09-24T15:46:55",
-    "zeilen": 44339,
+    "abruf_zeitpunkt": "2026-12-10T16:04:42",
+    "zeilen": 49817,
     "filter": {
       "waste": [
         "W1501",
@@ -129,7 +129,7 @@
   },
   "demo_r_gind3": {
     "beschreibung": "Bevölkerung - regionale Daten (1. Januar)",
-    "abruf_zeitpunkt": "2026-09-24T15:47:03",
+    "abruf_zeitpunkt": "2026-12-10T16:04:56",
     "zeilen": 1145,
     "filter": {
       "indic_de": [
@@ -186,7 +186,7 @@
   },
   "demo_gind": {
     "beschreibung": "Bevölkerung - EU-27 Aggregat (1. Januar)",
-    "abruf_zeitpunkt": "2026-09-24T15:47:03",
+    "abruf_zeitpunkt": "2026-12-10T16:05:00",
     "zeilen": 27,
     "filter": {
       "geo": [
@@ -201,7 +201,7 @@
   },
   "proj_25ndbi": {
     "beschreibung": "Bevölkerungsprojektionen 2025-2100",
-    "abruf_zeitpunkt": "2026-09-24T15:47:03",
+    "abruf_zeitpunkt": "2026-12-10T16:05:01",
     "zeilen": 29792,
     "filter": {
       "geo": [
@@ -253,8 +253,8 @@
   },
   "jvs_q_r21": {
     "beschreibung": "Quote der offenen Stellen (Job Vacancy Rate)",
-    "abruf_zeitpunkt": "2026-09-24T15:47:09",
-    "zeilen": 2223,
+    "abruf_zeitpunkt": "2026-12-10T16:05:10",
+    "zeilen": 2234,
     "filter": {
       "nace_r2_1": [
         "C",
@@ -275,7 +275,7 @@
   },
   "lfsa_egan22d": {
     "beschreibung": "Erwerbstätige nach NACE, Alter und Geschlecht",
-    "abruf_zeitpunkt": "2026-09-24T15:47:08",
+    "abruf_zeitpunkt": "2026-12-10T16:05:09",
     "zeilen": 771,
     "filter": {
       "nace_r2": [
@@ -294,8 +294,8 @@
   },
   "ds_045409": {
     "beschreibung": "Außenhandel – Verpackungen und Kunststoff-Vorprodukte (Menge in 100 kg), Eurostat Comext DS-045409",
-    "abruf_zeitpunkt": "2026-09-24T15:47:10",
-    "zeilen": 156477,
+    "abruf_zeitpunkt": "2026-12-10T16:05:12",
+    "zeilen": 156479,
     "filter": {
       "reporter": [
         "DE",
